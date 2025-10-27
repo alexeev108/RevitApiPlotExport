@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Users\alex206\Desktop\RevitAPI\RevitApiPlotExport\RevitApiPlotExport.dll"</Assembly>		
+		<AddInId>A9D6E252-FD08-495F-92B3-AC5B15195410</AddInId>		
+		<FullClassName>RevitApiPlotExport.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Набор листов</Text>
+	</AddIn>
+</RevitAddIns>
